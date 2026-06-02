@@ -1,0 +1,8 @@
+PyQt6>=6.4.0
+pynput>=1.7.6
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+pyinstaller>=5.13.0
+
+# Confirmed working on: PyQt6==6.11.0, pynput==1.8.2, pyperclip==1.11.0,
+#                       pyautogui==0.9.54, pyinstaller==6.20.0, Python 3.14.5
